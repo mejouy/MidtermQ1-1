@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Aula Maria",
+    "capacity": "300",
+    "location": "Apo Pilo Building",
+    "price": "300"
+  },
+  {
+    "id": 2,
+    "name": "Sacred Heart Center",
+    "capacity": "500",
+    "location": "SMU Main Campus",
+    "price": "2000"
+  }
+]
